@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="HikeApplication.ConfirmationPage"
+             Title="Confirm Hike Details">
+
+    <ScrollView>
+        <VerticalStackLayout Spacing="15" Padding="20">
+
+            <Label Text="Please confirm hike details:" 
+                   FontSize="20" 
+                   FontAttributes="Bold" 
+                   HorizontalOptions="Center"
+                   TextColor="#1565C0" />
+
+            <Frame BackgroundColor="#E3F2FD" Padding="15" BorderColor="#1565C0" CornerRadius="8">
+                <VerticalStackLayout Spacing="8">
+                    <Label x:Name="HikeDetailsLabel" 
+                           FontSize="14"
+                           LineBreakMode="WordWrap" />
+                </VerticalStackLayout>
+            </Frame>
+
+            <Grid ColumnDefinitions="*,*" ColumnSpacing="10" Margin="0,20,0,0">
+                <Button x:Name="EditButton" 
+                        Text="EDIT DETAILS" 
+                        BackgroundColor="#42A5F5"
+                        TextColor="White"
+                        Grid.Column="0"
+                        Clicked="OnEditClicked" />
+
+                <Button x:Name="SaveButton" 
+                        Text="SAVE HIKE" 
+                        BackgroundColor="#1565C0"
+                        TextColor="White"
+                        Grid.Column="1"
+                        Clicked="OnSaveClicked" />
+            </Grid>
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

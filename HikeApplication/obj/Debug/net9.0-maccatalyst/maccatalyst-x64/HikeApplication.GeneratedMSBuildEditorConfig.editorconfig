@@ -1,0 +1,73 @@
+is_global = true
+build_property.EnableAotAnalyzer = 
+build_property.EnableSingleFileAnalyzer = 
+build_property.EnableTrimAnalyzer = false
+build_property.IncludeAllContentForSelfExtract = 
+build_property.TargetFramework = net9.0-maccatalyst
+build_property.TargetPlatformMinVersion = 
+build_property.UsingMicrosoftNETSdkWeb = 
+build_property.ProjectTypeGuids = 
+build_property.InvariantGlobalization = false
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property.RootNamespace = HikeApplication
+build_property.ProjectDir = C:\Users\destr\source\repos\HikeApplication\HikeApplication\
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.EffectiveAnalysisLevelStyle = 9.0
+build_property.EnableCodeStyleSeverity = 
+
+[C:/Users/destr/source/repos/HikeApplication/HikeApplication/App.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = HikeApplication.App.xaml
+build_metadata.AdditionalFiles.TargetPath = App.xaml
+build_metadata.AdditionalFiles.RelativePath = App.xaml
+
+[C:/Users/destr/source/repos/HikeApplication/HikeApplication/AppShell.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = HikeApplication.AppShell.xaml
+build_metadata.AdditionalFiles.TargetPath = AppShell.xaml
+build_metadata.AdditionalFiles.RelativePath = AppShell.xaml
+
+[C:/Users/destr/source/repos/HikeApplication/HikeApplication/ConfirmationPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = HikeApplication.ConfirmationPage.xaml
+build_metadata.AdditionalFiles.TargetPath = ConfirmationPage.xaml
+build_metadata.AdditionalFiles.RelativePath = ConfirmationPage.xaml
+
+[C:/Users/destr/source/repos/HikeApplication/HikeApplication/EditHikePage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = HikeApplication.EditHikePage.xaml
+build_metadata.AdditionalFiles.TargetPath = EditHikePage.xaml
+build_metadata.AdditionalFiles.RelativePath = EditHikePage.xaml
+
+[C:/Users/destr/source/repos/HikeApplication/HikeApplication/HikeListPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = HikeApplication.HikeListPage.xaml
+build_metadata.AdditionalFiles.TargetPath = HikeListPage.xaml
+build_metadata.AdditionalFiles.RelativePath = HikeListPage.xaml
+
+[C:/Users/destr/source/repos/HikeApplication/HikeApplication/MainPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = HikeApplication.MainPage.xaml
+build_metadata.AdditionalFiles.TargetPath = MainPage.xaml
+build_metadata.AdditionalFiles.RelativePath = MainPage.xaml
+
+[C:/Users/destr/source/repos/HikeApplication/HikeApplication/Resources/Styles/Colors.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = HikeApplication.Resources.Styles.Colors.xaml
+build_metadata.AdditionalFiles.TargetPath = Resources\Styles\Colors.xaml
+build_metadata.AdditionalFiles.RelativePath = Resources\Styles\Colors.xaml
+
+[C:/Users/destr/source/repos/HikeApplication/HikeApplication/Resources/Styles/Styles.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = HikeApplication.Resources.Styles.Styles.xaml
+build_metadata.AdditionalFiles.TargetPath = Resources\Styles\Styles.xaml
+build_metadata.AdditionalFiles.RelativePath = Resources\Styles\Styles.xaml
+
+[C:/Users/destr/source/repos/HikeApplication/HikeApplication/SearchFilterPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = HikeApplication.SearchFilterPage.xaml
+build_metadata.AdditionalFiles.TargetPath = SearchFilterPage.xaml
+build_metadata.AdditionalFiles.RelativePath = SearchFilterPage.xaml

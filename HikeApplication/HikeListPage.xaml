@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:local="clr-namespace:HikeApplication"
+             x:Class="HikeApplication.HikeListPage"
+             Title="My Hikes">
+
+    <ContentPage.ToolbarItems>
+        <ToolbarItem Text="Search" Clicked="OnSearchClicked" />
+    </ContentPage.ToolbarItems>
+
+    <Grid RowDefinitions="Auto,*,Auto">
+
+        <!-- Header (Similar to Android Toolbar) -->
+        <Frame BackgroundColor="#1565C0" Padding="15" Grid.Row="0">
+            <Grid ColumnDefinitions="Auto,*,Auto">
+                <!-- Back Button -->
+                <Button x:Name="BackButton"
+                    Text="← Back"
+                    BackgroundColor="#0D47A1"
+                    TextColor="White"
+                    HorizontalOptions="Start"
+                    WidthRequest="100"
+                    Clicked="OnBackClicked"
+                    Grid.Column="0" />
+
+                <!-- Title -->
+                <Label Text="My Hikes" 
+                       FontSize="24" 
+                       FontAttributes="Bold" 
+                       HorizontalOptions="Center" 
+                       VerticalOptions="Center"
+                       TextColor="White"
+                       Grid.Column="1" />
+
+                <!-- Search Button -->
+                <Button x:Name="SearchButton"
+                    Text="Search"
+                    BackgroundColor="#1565C0"
+                    TextColor="White"
+                    HorizontalOptions="End"
+                    WidthRequest="120"
+                    Clicked="OnSearchClicked"
+                    Grid.Column="2" />
+            </Grid>
+        </Frame>
+
+        <!-- Hikes List (Similar to RecyclerView) -->
+        <CollectionView x:Name="HikesCollectionView"
+                    Grid.Row="1"
+                    SelectionMode="None"
+                    Margin="10">
+
+            <CollectionView.EmptyView>
+                <VerticalStackLayout HorizontalOptions="Center" VerticalOptions="Center" Spacing="20" Padding="40">
+                    <Label Text="No hikes yet!" 
+                           FontSize="20" 
+                           HorizontalOptions="Center" 
+                           FontAttributes="Bold"
+                           TextColor="#1565C0" />
+                    <Label Text="Tap the 'ADD HIKE' button to record your first hike." 
+                           FontSize="16" 
+                           HorizontalOptions="Center" 
+                           TextColor="Gray" />
+                </VerticalStackLayout>
+            </CollectionView.EmptyView>
+
+            <CollectionView.ItemTemplate>
+                <DataTemplate x:DataType="local:Hike">
+                    <Frame Margin="10,5" Padding="15" BackgroundColor="White">
+                        <Grid ColumnDefinitions="*,Auto" RowDefinitions="Auto,Auto,Auto,Auto">
+
+                            <!-- Hike Name -->
+                            <Label Text="{Binding Name}" 
+                                   FontSize="18" 
+                                   FontAttributes="Bold"
+                                   TextColor="#1565C0"
+                                   Grid.Column="0" Grid.Row="0" />
+
+                            <!-- Difficulty & Length -->
+                            <Label Text="{Binding Difficulty}" 
+                                   FontSize="12"
+                                   BackgroundColor="#E3F2FD"
+                                   TextColor="#1565C0"
+                                   Padding="8,2"
+                                   HorizontalOptions="Start"
+                                   Grid.Column="1" Grid.Row="0" />
+
+                            <!-- Location -->
+                            <Label Text="{Binding Location}" 
+                                   FontSize="14" 
+                                   TextColor="#666666"
+                                   Grid.Column="0" Grid.Row="1"
+                                   Margin="0,5,0,0" />
+
+                            <!-- Date & Length -->
+                            <Label Text="{Binding Date, StringFormat='{0:dd/MM/yyyy}'}" 
+                                   FontSize="12" 
+                                   TextColor="#999999"
+                                   Grid.Column="0" Grid.Row="2" />
+
+                            <Label Text="{Binding Length, StringFormat='{0} km'}" 
+                                   FontSize="12" 
+                                   TextColor="#666666"
+                                   Grid.Column="0" Grid.Row="3"
+                                   Margin="0,2,0,0" />
+
+                            <!-- Parking -->
+                            <Label Text="{Binding Parking, StringFormat='Parking: {0}'}" 
+                                   FontSize="12" 
+                                   TextColor="#666666"
+                                   Grid.Column="1" Grid.Row="2" />
+
+                            <!-- Edit Button (Similar to Android) -->
+                            <Button Text="EDIT" 
+                                    BackgroundColor="#42A5F5"
+                                    TextColor="White"
+                                    FontSize="10"
+                                    Padding="10,5"
+                                    Grid.Column="1" Grid.Row="3"
+                                    Clicked="OnEditClicked"
+                                    CommandParameter="{Binding .}" />
+
+                        </Grid>
+                    </Frame>
+                </DataTemplate>
+            </CollectionView.ItemTemplate>
+        </CollectionView>
+
+        <!-- Bottom Buttons (Similar to Android) -->
+        <Grid ColumnDefinitions="*,*" ColumnSpacing="10" Padding="20" Grid.Row="2">
+            <Button x:Name="AddHikeButton" 
+                    Text="ADD HIKE" 
+                    BackgroundColor="#1565C0"
+                    TextColor="White"
+                    Grid.Column="0"
+                    Clicked="OnAddHikeClicked" />
+
+            <Button x:Name="ResetButton" 
+                    Text="RESET DATABASE" 
+                    BackgroundColor="#D32F2F"
+                    TextColor="White"
+                    FontSize="12"
+                    Grid.Column="1"
+                    Clicked="OnResetClicked" />
+        </Grid>
+
+    </Grid>
+</ContentPage>

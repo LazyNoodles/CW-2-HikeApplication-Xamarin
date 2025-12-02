@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="HikeApplication.EditHikePage"
+             Title="Edit Hike">
+
+    <ScrollView>
+        <VerticalStackLayout Spacing="15" Padding="20,10">
+
+            <!-- Header -->
+            <Label Text="Edit Hike Details" 
+                   FontSize="24" 
+                   FontAttributes="Bold" 
+                   HorizontalOptions="Center" 
+                   TextColor="#1565C0" />
+
+            <!-- Hike Name -->
+            <Label Text="Hike Name *" FontSize="16" FontAttributes="Bold" TextColor="#1565C0"/>
+            <Entry x:Name="NameEntry" 
+                   Placeholder="Enter hike name"/>
+
+            <!-- Location -->
+            <Label Text="Location *" FontSize="16" FontAttributes="Bold" TextColor="#1565C0"/>
+            <Entry x:Name="LocationEntry" 
+                   Placeholder="Enter location"/>
+
+            <!-- Date -->
+            <Label Text="Date of Hike *" FontSize="16" FontAttributes="Bold" TextColor="#1565C0"/>
+            <DatePicker x:Name="DatePicker" 
+                       Format="dd/MM/yyyy" />
+
+            <!-- Parking Available -->
+            <Label Text="Parking Available *" FontSize="16" FontAttributes="Bold" TextColor="#1565C0"/>
+            <Picker x:Name="ParkingPicker"
+                    Title="Select parking availability">
+                <Picker.Items>
+                    <x:String>Yes</x:String>
+                    <x:String>No</x:String>
+                </Picker.Items>
+            </Picker>
+
+            <!-- Length -->
+            <Label Text="Length (km) *" FontSize="16" FontAttributes="Bold" TextColor="#1565C0"/>
+            <Entry x:Name="LengthEntry" 
+                   Placeholder="Enter length in km"
+                   Keyboard="Numeric"/>
+
+            <!-- Difficulty Level -->
+            <Label Text="Level of Difficulty *" FontSize="16" FontAttributes="Bold" TextColor="#1565C0"/>
+            <Picker x:Name="DifficultyPicker"
+                    Title="Select difficulty level">
+                <Picker.Items>
+                    <x:String>Easy</x:String>
+                    <x:String>Moderate</x:String>
+                    <x:String>Hard</x:String>
+                    <x:String>Very Hard</x:String>
+                </Picker.Items>
+            </Picker>
+
+            <!-- Description (Optional) -->
+            <Label Text="Description" FontSize="16" FontAttributes="Bold" TextColor="#1565C0"/>
+            <Editor x:Name="DescriptionEditor" 
+                    Placeholder="Additional details about the hike..."
+                    HeightRequest="80"
+                    AutoSize="TextChanges" />
+
+            <!-- Weather Conditions -->
+            <Label Text="Weather Conditions" FontSize="16" FontAttributes="Bold" TextColor="#1565C0"/>
+            <Picker x:Name="WeatherPicker"
+                    Title="Select weather conditions">
+                <Picker.Items>
+                    <x:String>Sunny</x:String>
+                    <x:String>Cloudy</x:String>
+                    <x:String>Rainy</x:String>
+                    <x:String>Windy</x:String>
+                    <x:String>Snow</x:String>
+                    <x:String>Foggy</x:String>
+                </Picker.Items>
+            </Picker>
+
+            <!-- Number of Hikers -->
+            <Label Text="Number of Hikers" FontSize="16" FontAttributes="Bold" TextColor="#1565C0"/>
+            <Entry x:Name="HikersEntry" 
+                   Placeholder="Optional - number of hikers"
+                   Keyboard="Numeric"/>
+
+            <!-- Buttons -->
+            <Grid ColumnDefinitions="*,*" ColumnSpacing="10" Margin="0,20,0,0">
+                <Button x:Name="CancelButton" 
+                        Text="CANCEL" 
+                        BackgroundColor="#0D47A1"
+                        TextColor="White"
+                        Grid.Column="0"
+                        Clicked="OnCancelClicked" />
+
+                <Button x:Name="UpdateButton" 
+                        Text="UPDATE HIKE" 
+                        BackgroundColor="#1565C0"
+                        TextColor="White"
+                        Grid.Column="1"
+                        Clicked="OnUpdateClicked" />
+            </Grid>
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

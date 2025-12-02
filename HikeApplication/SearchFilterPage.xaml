@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="HikeApplication.SearchFilterPage"
+             Title="Search &amp; Filter Hikes">
+
+    <ScrollView>
+        <StackLayout Padding="20" Spacing="15">
+
+            <!-- Search Text -->
+            <Frame BackgroundColor="#E3F2FD" Padding="15" BorderColor="#1565C0" CornerRadius="8">
+                <StackLayout Spacing="8">
+                    <Label Text="Search Text" FontAttributes="Bold" FontSize="16" TextColor="#1565C0" />
+                    <Entry x:Name="SearchEntry" 
+                           Placeholder="Search by name, location, description..." 
+                           BackgroundColor="White" />
+                </StackLayout>
+            </Frame>
+
+            <!-- Difficulty Filter -->
+            <Frame BackgroundColor="#E3F2FD" Padding="15" BorderColor="#1565C0" CornerRadius="8">
+                <StackLayout Spacing="8">
+                    <Label Text="Difficulty Level" FontAttributes="Bold" FontSize="16" TextColor="#1565C0" />
+                    <Picker x:Name="DifficultyPicker" Title="Select Difficulty">
+                        <Picker.Items>
+                            <x:String>Easy</x:String>
+                            <x:String>Moderate</x:String>
+                            <x:String>Hard</x:String>
+                            <x:String>Very Hard</x:String>
+                        </Picker.Items>
+                    </Picker>
+                </StackLayout>
+            </Frame>
+
+            <!-- Weather Conditions -->
+            <Frame BackgroundColor="#E3F2FD" Padding="15" BorderColor="#1565C0" CornerRadius="8">
+                <StackLayout Spacing="8">
+                    <Label Text="Weather Conditions" FontAttributes="Bold" FontSize="16" TextColor="#1565C0" />
+                    <Picker x:Name="WeatherPicker" Title="Select Weather">
+                        <Picker.Items>
+                            <x:String>Sunny</x:String>
+                            <x:String>Cloudy</x:String>
+                            <x:String>Rainy</x:String>
+                            <x:String>Windy</x:String>
+                            <x:String>Snow</x:String>
+                            <x:String>Foggy</x:String>
+                        </Picker.Items>
+                    </Picker>
+                </StackLayout>
+            </Frame>
+
+            <!-- Parking Availability -->
+            <Frame BackgroundColor="#E3F2FD" Padding="15" BorderColor="#1565C0" CornerRadius="8">
+                <StackLayout Spacing="8">
+                    <Label Text="Parking Available" FontAttributes="Bold" FontSize="16" TextColor="#1565C0" />
+                    <Picker x:Name="ParkingPicker" Title="Parking Available">
+                        <Picker.Items>
+                            <x:String>Yes</x:String>
+                            <x:String>No</x:String>
+                        </Picker.Items>
+                    </Picker>
+                </StackLayout>
+            </Frame>
+
+            <!-- Length Range -->
+            <Frame BackgroundColor="#E3F2FD" Padding="15" BorderColor="#1565C0" CornerRadius="8">
+                <StackLayout Spacing="8">
+                    <Label Text="Hike Length (km)" FontAttributes="Bold" FontSize="16" TextColor="#1565C0" />
+                    <Grid ColumnDefinitions="*,Auto,*" ColumnSpacing="10">
+                        <Entry x:Name="MinLengthEntry" 
+                               Placeholder="Min" 
+                               Keyboard="Numeric" 
+                               Grid.Column="0" />
+                        <Label Text="to" 
+                               VerticalOptions="Center" 
+                               HorizontalOptions="Center" 
+                               Grid.Column="1" />
+                        <Entry x:Name="MaxLengthEntry" 
+                               Placeholder="Max" 
+                               Keyboard="Numeric" 
+                               Grid.Column="2" />
+                    </Grid>
+                </StackLayout>
+            </Frame>
+
+            <!-- Number of Hikers -->
+            <Frame BackgroundColor="#E3F2FD" Padding="15" BorderColor="#1565C0" CornerRadius="8">
+                <StackLayout Spacing="8">
+                    <Label Text="Minimum Number of Hikers" FontAttributes="Bold" FontSize="16" TextColor="#1565C0" />
+                    <Entry x:Name="MinHikersEntry" 
+                           Placeholder="e.g., 2" 
+                           Keyboard="Numeric" />
+                </StackLayout>
+            </Frame>
+
+            <!-- Date Range -->
+            <Frame BackgroundColor="#E3F2FD" Padding="15" BorderColor="#1565C0" CornerRadius="8">
+                <StackLayout Spacing="8">
+                    <Label Text="Date Range" FontAttributes="Bold" FontSize="16" TextColor="#1565C0" />
+                    <DatePicker x:Name="StartDatePicker" 
+                                Format="yyyy-MM-dd" 
+                                MinimumDate="2020-01-01" />
+                    <Label Text="to" HorizontalOptions="Center" />
+                    <DatePicker x:Name="EndDatePicker" 
+                                Format="yyyy-MM-dd" 
+                                MinimumDate="2020-01-01" />
+                </StackLayout>
+            </Frame>
+
+            <!-- Action Buttons -->
+            <StackLayout Spacing="10">
+                <Button x:Name="SearchButton" 
+                        Text="Apply Search &amp; Filters" 
+                        Clicked="OnSearchClicked" 
+                        BackgroundColor="#1565C0" 
+                        TextColor="White" 
+                        HeightRequest="50" />
+
+                <Button x:Name="SavePreferencesButton" 
+                        Text="Save Filter Preferences" 
+                        Clicked="OnSavePreferencesClicked" 
+                        BackgroundColor="#42A5F5" 
+                        TextColor="White" 
+                        HeightRequest="45" />
+
+                <Button x:Name="ClearButton" 
+                        Text="Clear All Filters" 
+                        Clicked="OnClearClicked" 
+                        BackgroundColor="#0D47A1" 
+                        TextColor="White" 
+                        HeightRequest="45" />
+
+                <Button x:Name="ResetButton" 
+                        Text="Reset to Default" 
+                        Clicked="OnResetClicked" 
+                        BackgroundColor="#D32F2F" 
+                        TextColor="White" 
+                        HeightRequest="45" />
+            </StackLayout>
+
+        </StackLayout>
+    </ScrollView>
+</ContentPage>

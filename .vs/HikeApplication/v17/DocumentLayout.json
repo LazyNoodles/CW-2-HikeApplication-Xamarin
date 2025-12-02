@@ -1,0 +1,249 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\destr\\source\\repos\\HikeApplication\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A5C023E5-0A67-4592-99A9-7B9BDE048A04}|HikeApplication\\HikeApplication.csproj|c:\\users\\destr\\source\\repos\\hikeapplication\\hikeapplication\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A5C023E5-0A67-4592-99A9-7B9BDE048A04}|HikeApplication\\HikeApplication.csproj|solutionrelative:hikeapplication\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A5C023E5-0A67-4592-99A9-7B9BDE048A04}|HikeApplication\\HikeApplication.csproj|c:\\users\\destr\\source\\repos\\hikeapplication\\hikeapplication\\hikerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A5C023E5-0A67-4592-99A9-7B9BDE048A04}|HikeApplication\\HikeApplication.csproj|solutionrelative:hikeapplication\\hikerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A5C023E5-0A67-4592-99A9-7B9BDE048A04}|HikeApplication\\HikeApplication.csproj|c:\\users\\destr\\source\\repos\\hikeapplication\\hikeapplication\\hikelistpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{A5C023E5-0A67-4592-99A9-7B9BDE048A04}|HikeApplication\\HikeApplication.csproj|solutionrelative:hikeapplication\\hikelistpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A5C023E5-0A67-4592-99A9-7B9BDE048A04}|HikeApplication\\HikeApplication.csproj|c:\\users\\destr\\source\\repos\\hikeapplication\\hikeapplication\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{A5C023E5-0A67-4592-99A9-7B9BDE048A04}|HikeApplication\\HikeApplication.csproj|solutionrelative:hikeapplication\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A5C023E5-0A67-4592-99A9-7B9BDE048A04}|HikeApplication\\HikeApplication.csproj|c:\\users\\destr\\source\\repos\\hikeapplication\\hikeapplication\\searchfilterpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{A5C023E5-0A67-4592-99A9-7B9BDE048A04}|HikeApplication\\HikeApplication.csproj|solutionrelative:hikeapplication\\searchfilterpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A5C023E5-0A67-4592-99A9-7B9BDE048A04}|HikeApplication\\HikeApplication.csproj|c:\\users\\destr\\source\\repos\\hikeapplication\\hikeapplication\\hikelistpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A5C023E5-0A67-4592-99A9-7B9BDE048A04}|HikeApplication\\HikeApplication.csproj|solutionrelative:hikeapplication\\hikelistpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A5C023E5-0A67-4592-99A9-7B9BDE048A04}|HikeApplication\\HikeApplication.csproj|c:\\users\\destr\\source\\repos\\hikeapplication\\hikeapplication\\searchfilterpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A5C023E5-0A67-4592-99A9-7B9BDE048A04}|HikeApplication\\HikeApplication.csproj|solutionrelative:hikeapplication\\searchfilterpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A5C023E5-0A67-4592-99A9-7B9BDE048A04}|HikeApplication\\HikeApplication.csproj|c:\\users\\destr\\source\\repos\\hikeapplication\\hikeapplication\\searchpreferences.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A5C023E5-0A67-4592-99A9-7B9BDE048A04}|HikeApplication\\HikeApplication.csproj|solutionrelative:hikeapplication\\searchpreferences.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A5C023E5-0A67-4592-99A9-7B9BDE048A04}|HikeApplication\\HikeApplication.csproj|c:\\users\\destr\\source\\repos\\hikeapplication\\hikeapplication\\edithikepage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{A5C023E5-0A67-4592-99A9-7B9BDE048A04}|HikeApplication\\HikeApplication.csproj|solutionrelative:hikeapplication\\edithikepage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A5C023E5-0A67-4592-99A9-7B9BDE048A04}|HikeApplication\\HikeApplication.csproj|c:\\users\\destr\\source\\repos\\hikeapplication\\hikeapplication\\edithikepage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A5C023E5-0A67-4592-99A9-7B9BDE048A04}|HikeApplication\\HikeApplication.csproj|solutionrelative:hikeapplication\\edithikepage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A5C023E5-0A67-4592-99A9-7B9BDE048A04}|HikeApplication\\HikeApplication.csproj|c:\\users\\destr\\source\\repos\\hikeapplication\\hikeapplication\\confirmationpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{A5C023E5-0A67-4592-99A9-7B9BDE048A04}|HikeApplication\\HikeApplication.csproj|solutionrelative:hikeapplication\\confirmationpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A5C023E5-0A67-4592-99A9-7B9BDE048A04}|HikeApplication\\HikeApplication.csproj|c:\\users\\destr\\source\\repos\\hikeapplication\\hikeapplication\\confirmationpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A5C023E5-0A67-4592-99A9-7B9BDE048A04}|HikeApplication\\HikeApplication.csproj|solutionrelative:hikeapplication\\confirmationpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A5C023E5-0A67-4592-99A9-7B9BDE048A04}|HikeApplication\\HikeApplication.csproj|c:\\users\\destr\\source\\repos\\hikeapplication\\hikeapplication\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A5C023E5-0A67-4592-99A9-7B9BDE048A04}|HikeApplication\\HikeApplication.csproj|solutionrelative:hikeapplication\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A5C023E5-0A67-4592-99A9-7B9BDE048A04}|HikeApplication\\HikeApplication.csproj|c:\\users\\destr\\source\\repos\\hikeapplication\\hikeapplication\\hike.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A5C023E5-0A67-4592-99A9-7B9BDE048A04}|HikeApplication\\HikeApplication.csproj|solutionrelative:hikeapplication\\hike.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\destr\\source\\repos\\HikeApplication\\HikeApplication\\App.xaml.cs",
+              "RelativeDocumentMoniker": "HikeApplication\\App.xaml.cs",
+              "ToolTip": "C:\\Users\\destr\\source\\repos\\HikeApplication\\HikeApplication\\App.xaml.cs",
+              "RelativeToolTip": "HikeApplication\\App.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAswAsAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T17:15:37.265Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "SearchPreferences.cs",
+              "DocumentMoniker": "C:\\Users\\destr\\source\\repos\\HikeApplication\\HikeApplication\\SearchPreferences.cs",
+              "RelativeDocumentMoniker": "HikeApplication\\SearchPreferences.cs",
+              "ToolTip": "C:\\Users\\destr\\source\\repos\\HikeApplication\\HikeApplication\\SearchPreferences.cs",
+              "RelativeToolTip": "HikeApplication\\SearchPreferences.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAA9wBAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T16:33:56.215Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "SearchFilterPage.xaml",
+              "DocumentMoniker": "C:\\Users\\destr\\source\\repos\\HikeApplication\\HikeApplication\\SearchFilterPage.xaml",
+              "RelativeDocumentMoniker": "HikeApplication\\SearchFilterPage.xaml",
+              "ToolTip": "C:\\Users\\destr\\source\\repos\\HikeApplication\\HikeApplication\\SearchFilterPage.xaml",
+              "RelativeToolTip": "HikeApplication\\SearchFilterPage.xaml",
+              "ViewState": "AgIAAH4AAAAAAAAAAAAAAIQAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-30T16:34:55.794Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "HikeListPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\destr\\source\\repos\\HikeApplication\\HikeApplication\\HikeListPage.xaml.cs",
+              "RelativeDocumentMoniker": "HikeApplication\\HikeListPage.xaml.cs",
+              "ToolTip": "C:\\Users\\destr\\source\\repos\\HikeApplication\\HikeApplication\\HikeListPage.xaml.cs",
+              "RelativeToolTip": "HikeApplication\\HikeListPage.xaml.cs",
+              "ViewState": "AgIAALQAAAAAAAAAAAAIwNgAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T14:42:52.043Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "HikeRepository.cs",
+              "DocumentMoniker": "C:\\Users\\destr\\source\\repos\\HikeApplication\\HikeApplication\\HikeRepository.cs",
+              "RelativeDocumentMoniker": "HikeApplication\\HikeRepository.cs",
+              "ToolTip": "C:\\Users\\destr\\source\\repos\\HikeApplication\\HikeApplication\\HikeRepository.cs",
+              "RelativeToolTip": "HikeApplication\\HikeRepository.cs",
+              "ViewState": "AgIAAMwAAAAAAAAAAAAIwNcAAABfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T14:06:10.292Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "EditHikePage.xaml",
+              "DocumentMoniker": "C:\\Users\\destr\\source\\repos\\HikeApplication\\HikeApplication\\EditHikePage.xaml",
+              "RelativeDocumentMoniker": "HikeApplication\\EditHikePage.xaml",
+              "ToolTip": "C:\\Users\\destr\\source\\repos\\HikeApplication\\HikeApplication\\EditHikePage.xaml",
+              "RelativeToolTip": "HikeApplication\\EditHikePage.xaml",
+              "ViewState": "AgIAAF0AAAAAAAAAAAAAAGgAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-25T15:01:38.243Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MainPage.xaml",
+              "DocumentMoniker": "C:\\Users\\destr\\source\\repos\\HikeApplication\\HikeApplication\\MainPage.xaml",
+              "RelativeDocumentMoniker": "HikeApplication\\MainPage.xaml",
+              "ToolTip": "C:\\Users\\destr\\source\\repos\\HikeApplication\\HikeApplication\\MainPage.xaml",
+              "RelativeToolTip": "HikeApplication\\MainPage.xaml",
+              "ViewState": "AgIAAF8AAAAAAAAAAAAIwG8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-24T16:51:42.541Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "HikeListPage.xaml",
+              "DocumentMoniker": "C:\\Users\\destr\\source\\repos\\HikeApplication\\HikeApplication\\HikeListPage.xaml",
+              "RelativeDocumentMoniker": "HikeApplication\\HikeListPage.xaml",
+              "ToolTip": "C:\\Users\\destr\\source\\repos\\HikeApplication\\HikeApplication\\HikeListPage.xaml",
+              "RelativeToolTip": "HikeApplication\\HikeListPage.xaml",
+              "ViewState": "AgIAAIQAAAAAAAAAAAAIwJQAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-25T14:42:10.044Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "SearchFilterPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\destr\\source\\repos\\HikeApplication\\HikeApplication\\SearchFilterPage.xaml.cs",
+              "RelativeDocumentMoniker": "HikeApplication\\SearchFilterPage.xaml.cs",
+              "ToolTip": "C:\\Users\\destr\\source\\repos\\HikeApplication\\HikeApplication\\SearchFilterPage.xaml.cs",
+              "RelativeToolTip": "HikeApplication\\SearchFilterPage.xaml.cs",
+              "ViewState": "AgIAAF4AAAAAAAAAAAAwwGYAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T16:35:54.424Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "EditHikePage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\destr\\source\\repos\\HikeApplication\\HikeApplication\\EditHikePage.xaml.cs",
+              "RelativeDocumentMoniker": "HikeApplication\\EditHikePage.xaml.cs",
+              "ToolTip": "C:\\Users\\destr\\source\\repos\\HikeApplication\\HikeApplication\\EditHikePage.xaml.cs",
+              "RelativeToolTip": "HikeApplication\\EditHikePage.xaml.cs",
+              "ViewState": "AgIAAIAAAAAAAAAAAAAswIwAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T15:01:56.303Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ConfirmationPage.xaml",
+              "DocumentMoniker": "C:\\Users\\destr\\source\\repos\\HikeApplication\\HikeApplication\\ConfirmationPage.xaml",
+              "RelativeDocumentMoniker": "HikeApplication\\ConfirmationPage.xaml",
+              "ToolTip": "C:\\Users\\destr\\source\\repos\\HikeApplication\\HikeApplication\\ConfirmationPage.xaml",
+              "RelativeToolTip": "HikeApplication\\ConfirmationPage.xaml",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAACIAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-25T13:58:41.223Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ConfirmationPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\destr\\source\\repos\\HikeApplication\\HikeApplication\\ConfirmationPage.xaml.cs",
+              "RelativeDocumentMoniker": "HikeApplication\\ConfirmationPage.xaml.cs",
+              "ToolTip": "C:\\Users\\destr\\source\\repos\\HikeApplication\\HikeApplication\\ConfirmationPage.xaml.cs",
+              "RelativeToolTip": "HikeApplication\\ConfirmationPage.xaml.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAgwDoAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T13:59:11.714Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "MainPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\destr\\source\\repos\\HikeApplication\\HikeApplication\\MainPage.xaml.cs",
+              "RelativeDocumentMoniker": "HikeApplication\\MainPage.xaml.cs",
+              "ToolTip": "C:\\Users\\destr\\source\\repos\\HikeApplication\\HikeApplication\\MainPage.xaml.cs",
+              "RelativeToolTip": "HikeApplication\\MainPage.xaml.cs",
+              "ViewState": "AgIAAE8AAAAAAAAAAADwv10AAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T13:53:26.207Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Hike.cs",
+              "DocumentMoniker": "C:\\Users\\destr\\source\\repos\\HikeApplication\\HikeApplication\\Hike.cs",
+              "RelativeDocumentMoniker": "HikeApplication\\Hike.cs",
+              "ToolTip": "C:\\Users\\destr\\source\\repos\\HikeApplication\\HikeApplication\\Hike.cs",
+              "RelativeToolTip": "HikeApplication\\Hike.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAA7wCMAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T16:52:27.577Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
